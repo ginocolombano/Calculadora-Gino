@@ -1,0 +1,72 @@
+html {
+    padding: auto;
+    margin: 0%;
+}
+h1 {
+    color: rgb(117, 11, 11);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;  
+    font-size: medium;
+    font-weight: 20px ;
+    margin: 0%;
+}   
+header {
+    color: rgb(117, 11, 11);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;  
+    font-size: small;
+    font-weight: 20px ;
+    margin: 1%;
+}
+footer {
+    color: rgb(117, 11, 11);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;  
+    font-size: medium;
+    font-weight: 20px ;
+    margin: 1%;
+}
+head {
+    color: rgb(117, 11, 11);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;  
+    font-size: medium;
+    font-weight: 20px ;
+    margin: 1%;
+}
+.br {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;  
+    font-size: small;
+    font-weight: 15px ;
+    margin: 0%;
+}
+.foto {
+    width: 250px;
+    margin: 10px;
+    
+}
+h2 {
+    color: rgb(117, 11, 11);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;  
+    font-size: medium;
+    font-weight: 20px ;
+    margin: 0%;
+}   
+h3 {
+    color: rgb(117, 11, 11);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;  
+    font-size: medium;
+    font-weight: 20px ;
+    margin: 0%;
+}   
+.proyecto {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;  
+    font-size: small;
+    font-weight: 15px ;
+    margin: 0%;
+}
+
